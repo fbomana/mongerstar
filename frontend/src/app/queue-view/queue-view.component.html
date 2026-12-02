@@ -1,4 +1,4 @@
-<span class="important">Current turn:</span>
+<h2>Current turn:</h2>
 <div class="current-song">
 	<span class="right">
 		<input type="button" class="next" value="delay turn" (click)="delayTurn()">
@@ -7,12 +7,12 @@
 	<span class="song-title">{{currentTurn().song.title}}</span><br>
 	<span class="singers">{{currentTurn().singer1.name}} - {{currentTurn().singer2.name}}</span>
 </div>
-<span class="important">Queue:</span>
+<h2>Queue:</h2>
 <div class="container">
 	<div class="queue">
 		@for( turn of turnQueue(); track turn.singer1 ) {
 			<div class="song">
-				<span class="song-title">{{turn.song.title}}</span> ({{turn.singer1.score + turn.singer2.score}})<span class="close right" (click)="removeTurn( turn )"><b>X</b></span><br>
+				<span class="song-title">{{turn.song.title}}</span> ({{turn.singer1.score + turn.singer2.score}})<span (click)="removeTurn( turn )" class="material-symbols-outlined delete right">delete</span><br>
 				<span class="singers">{{turn.singer1.name}} ({{turn.singer1.score}}) - {{turn.singer2.name}} ({{turn.singer2.score}})</span><br>
 			</div>
 		}

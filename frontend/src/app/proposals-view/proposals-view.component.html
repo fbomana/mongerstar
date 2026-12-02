@@ -1,9 +1,9 @@
-<span class="important">Proposals</span>
+<h2>Proposals</h2>
 <div class="container">
     <div class="proposals">
         @for( proposal of proposals(); track proposal.song ) {
         <div class="song">
-            <span (click)="createNewTurn( proposal.song, proposal.singer )" class="song-title">{{proposal.song.title}}</span> {{proposal.song.author}} <span class="close right" (click)="removeProposal( proposal )"><b>X</b></span><br>
+            <span (click)="createNewTurn( proposal.song, proposal.singer )" class="song-title">{{proposal.song.title}}</span> {{proposal.song.author}} <span class="material-symbols-outlined delete right" (click)="removeProposal( proposal )">delete</span><br>
             <span (click)="createNewTurn( proposal.song, proposal.singer )" class="singer">{{proposal.singer.name}}</span><br>
         </div>
         }

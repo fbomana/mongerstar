@@ -1,9 +1,36 @@
 div.formulario {
-	border-radius: 8%;
-	border-color: rgb(154, 153, 150);
-	border-style: solid;
-	color: gray;
-	padding: 0.5em;
+	border-radius: 10px;
+	border: 2px solid indigo;
+	color: indigo;
+	padding: 0.6em;
+	margin-bottom: 10px;
+}
+
+div.formulario input[type="text"] {
+    width : 85%;
+    border: 1px solid indigo;
+}
+
+[list="authors"] {
+    width : 80%;
+    margin-top:5px;
+    border: 1px solid indigo;
+}
+
+div.formulario label {
+    width: 20%;
+
+}
+
+div.formulario select {
+    margin-top:5px;
+    border: 1px solid indigo;
+}
+
+
+div.formulario input[type="button"] {
+    margin-top:5px;
+    margin-right:10px;
 }
 
 div.songlist {
@@ -45,20 +72,6 @@ div.invisible {
 
 div.visible {
 	display:block;
-}
-
-span.close {
-	border:1px solid gray;
-	border-radius:10%;
-	background-color: lightgray;
-	padding:3px;
-	font-weight: bolder;
-	float:right;
-	
-}
-
-span.close:hover {
-	cursor:pointer;
 }
 
 select {

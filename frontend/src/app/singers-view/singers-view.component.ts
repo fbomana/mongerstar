@@ -26,8 +26,8 @@ export class SingersViewComponent {
     });
   }
 
-  async removeSinger( event: Event ) {
-    const singerToDelete = ( event.target as HTMLInputElement ).value;
+  async removeSinger( singerToDelete : string ) {
+    //const singerToDelete = ( event.target as HTMLInputElement ).value;
     await this.singerService.deleteSinger( singerToDelete );
     this.readSingersList();
   }

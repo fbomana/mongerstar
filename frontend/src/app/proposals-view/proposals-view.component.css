@@ -1,30 +1,10 @@
-span.song-title {
-	font-weight: 600;
-	font-size: large
-}
-
 div.proposals {
 	display:block;
 	overflow-y: scroll;
 }
 
-span.right {
-    float:right;
-}
-
-span.important {
-	font-size:1.5em;
-	font-weight: bolder;
-	color:darkblue;
-}
-
-span.close {
-	border:1px solid gray;
-	border-radius:10%;
-	background-color: lightgray;
-	padding:3px;
-	font-weight: bolder;
-	float:right;
+span.song-title:hover {
+    cursor:pointer
 }
 
 div.newturn {
@@ -57,20 +37,6 @@ div.invisible {
 
 div.visible {
 	display:block;
-}
-
-span.close {
-	border:1px solid gray;
-	border-radius:10%;
-	background-color: lightgray;
-	padding:3px;
-	font-weight: bolder;
-	float:right;
-
-}
-
-span.close:hover {
-	cursor:pointer;
 }
 
 select {

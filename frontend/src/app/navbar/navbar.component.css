@@ -1,14 +1,21 @@
-td {
-    border-radius: 8%;
-    border-color: gray;
-    border-style: solid;
-    color: gray;
-    padding: 2px;
+table {
+    width:100%;
+    margin-top:10px;
+    border-collapse: separate;
+    border-spacing: 5px;
 }
 
+td {
+    border-radius: 8%;
+    border-color: indigo;
+    border-style: solid;
+    padding: 2px;
+    vertical-align: top;
+    box-shadow: 3px 3px;
+}
 
 a {
     text-decoration: none;
-    color: #404040;
+    color: purple;
 }
 
